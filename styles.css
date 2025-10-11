@@ -1,0 +1,18 @@
+/* Simple responsive styles */
+:root{--bg:#f7f7fb;--card:#ffffff;--accent:#0b5cff;--muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:var(--bg); color:#111}
+.container{max-width:980px;margin:0 auto;padding:24px}
+.site-header{background:linear-gradient(90deg,#ffffff, #fbfdff);border-bottom:1px solid #e6e9ef;padding:28px 0}
+.site-header h1{margin:0;font-size:28px}
+.subtitle{margin:6px 0 0;color:var(--muted)}
+.nav{margin-top:12px}
+.nav a{margin-right:12px;text-decoration:none;color:var(--accent)}
+.card{background:var(--card);padding:18px;border-radius:12px;margin:18px 0;box-shadow:0 6px 18px rgba(12,20,40,0.06)}
+.skills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.skills li{background:#eef2ff;padding:6px 10px;border-radius:999px;font-size:13px}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.project h3{margin:0 0 6px}
+.meta{font-size:13px;color:var(--muted)}
+.site-footer{padding:18px 0;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:560px){.site-header h1{font-size:22px}}
